@@ -193,6 +193,27 @@ textarea::placeholder{color:var(--muted)}
 .toast{position:fixed;bottom:20px;right:20px;z-index:100;background:var(--s2);border:1px solid var(--border2);border-radius:10px;padding:10px 16px;font-size:12px;transform:translateY(16px);opacity:0;transition:all .3s;pointer-events:none;max-width:280px}
 .toast.show{transform:translateY(0);opacity:1}
 .toast.err{border-color:var(--red);color:var(--red)}
+/* mobile responsive */
+@media (max-width: 768px) {
+  html,body,#root{overflow:auto}
+  .shell{height:auto;min-height:100vh}
+  .main{grid-template-columns:1fr;grid-template-rows:auto 1fr;overflow:auto}
+  .cam-panel{height:auto;flex-direction:row;border-right:none;border-bottom:1px solid var(--border);max-height:160px}
+  .cam-viewport{width:120px;min-width:120px;flex-shrink:0}
+  .cam-info{flex:1;padding:8px 10px;gap:5px;overflow-y:auto;border-top:none;border-left:1px solid var(--border)}
+  .info-val{font-size:11px}
+  .right{min-height:0;overflow:auto}
+  .iv-view{overflow:auto}
+  .setup{padding:20px 16px;gap:18px}
+  .setup-h{font-size:22px}
+  .fields{grid-template-columns:1fr}
+  .q-text{font-size:14px}
+  .q-section{padding:14px 16px 12px}
+  .ans-section{padding:10px 16px 12px}
+  .fb-section{padding:10px 16px}
+  .qa-grid{grid-template-columns:1fr}
+  .done-view{padding:20px 16px}
+}
 </style>
 </head>
 <body>
