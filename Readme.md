@@ -128,7 +128,7 @@ The interview flow is managed by a **LangGraph StateGraph** using interrupt/resu
 ## 🙋 Author
 
 **Bhoomi**  
-Final-year BCA student | AI Engineer  
+MCA student | AI Engineer  
 
 
 ---
