@@ -3,12 +3,12 @@ from dotenv import load_dotenv
 from langgraph.checkpoint.memory import InMemorySaver
 import os
 
-MODEL_NAME = "llama3-70b-8192"
+MODEL_NAME = "openai/gpt-oss-120b"
 load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY","").strip()
 model       = ChatGroq(
     api_key=GROQ_API_KEY,
-    model="llama-3.3-70b-versatile",   # stronger model → better interview feel
+    model="openai/gpt-oss-120b",   
     temperature=1.7,
 )
 checkpointer = InMemorySaver()
